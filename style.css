@@ -27,3 +27,4 @@ html[data-lang=en] [data-l=en],html[data-lang=ar] [data-l=ar]{display:block}
 html[data-lang=en] span[data-l=en],html[data-lang=ar] span[data-l=ar]{display:inline}
 
 h3{font-size:17px;margin:22px 0 4px}
+.logo{display:inline-block;line-height:0}.logo img{height:44px;width:auto;display:block}
