@@ -1,1 +1,543 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FLIX</title><meta http-equiv="refresh" content="0;url=privacy.html"></head><body><a href="privacy.html">FLIX Privacy</a> · <a href="terms.html">Terms</a></body></html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLIX - شكل فاتح ونظيف</title>
+<meta name="claude:search" content="Prototype landing page for FLIX, a language learning app where you tap any word in movie, song or podcast subtitles to see its translation and save it. Light, clean Apple-style design in purple and blue, with real app screenshots in phone and laptop frames, a live tap-a-word demo that shows the Arabic meaning in a small bubble, a sun and moon light or dark switch, Arabic right-to-left with an English switch, download buttons and FAQ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&family=IBM+Plex+Sans+Arabic:wght@500;600;700&family=IBM+Plex+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--soft:#f5f4ff;--ink:#12103a;--mute:#5d5a85;--line:#e6e3fb;--pur:#7442ff;--blu:#2b62ff;--grad:linear-gradient(135deg,#8a4dff,#2b62ff);--logo:#111;--card:#fff;--btnbg:#12103a;--btnfg:#fff;--base1:#ecebf7;--base2:#c7c4de;--app:#14122b;--app2:#1d1a3a;--appl:#2c2858;--appm:#a6a2cf}
+html[data-mode=dark]{color-scheme:dark;--logo:#fff;--bg:#151619;--soft:#202125;--ink:#f4f4f6;--mute:#a4a5ae;--line:#2f3036;--card:#292a2f;--btnbg:#fff;--btnfg:#151619;--base1:#44454c;--base2:#26272b}
+body{transition:background .3s,color .3s}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Tajawal","Inter",system-ui,sans-serif;overflow-x:clip}
+html[lang=en] body{font-family:"Inter","Tajawal",system-ui,sans-serif;font-size:16px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.12;margin:0}
+h1,h2,h3,.row3 b{font-family:"IBM Plex Sans Arabic","IBM Plex Sans",sans-serif;font-weight:700}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3,html[lang=en] .row3 b{font-family:"IBM Plex Sans","IBM Plex Sans Arabic",sans-serif}
+h2{font-size:clamp(30px,4.6vw,48px);font-weight:700}
+.lead{color:var(--mute);font-size:clamp(16px,1.9vw,20px);max-width:58ch}
+section{padding:110px 0}
+.center{text-align:center}.center .lead{margin-inline:auto}
+
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap,footer .wrap{direction:ltr}
+nav a,nav button,footer a{unicode-bidi:plaintext}
+nav .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font:800 21px/1 "Inter"}
+.brand{gap:9px}
+.brand .lgF{height:27px;width:auto}
+.brand .lgT{display:block;height:32px;aspect-ratio:500/296;background:var(--logo);-webkit-mask:url(assets/logoT.png) center/contain no-repeat;mask:url(assets/logoT.png) center/contain no-repeat}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;margin-inline-start:auto;color:var(--mute);font-size:15px}
+nav ul a:hover{color:var(--ink)}
+.mode{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0;flex:none}
+.mode svg{width:20px;height:20px}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 14px "Inter";cursor:pointer;min-height:40px}
+.navcta{background:var(--btnbg);color:var(--btnfg);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700}
+:focus-visible{outline:2px solid var(--pur);outline-offset:3px}
+@media(max-width:760px){nav ul,.navcta{display:none}nav .lang{margin-inline-start:auto}}
+
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.center .btns,.hero .btns{justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:12px;border-radius:16px;padding:12px 20px;min-height:58px;font-weight:700;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:26px;height:26px;flex:none}
+.btn small{display:block;font-size:12px;font-weight:500;opacity:.75;line-height:1.2}
+.btn b{display:block;font-size:17px;line-height:1.25}
+.btn.play{background:var(--btnbg);color:var(--btnfg)}
+.btn.pc{background:var(--grad);color:#fff;box-shadow:0 12px 34px -12px rgba(116,66,255,.8)}
+
+/* ---------- devices ---------- */
+.ph{position:relative;aspect-ratio:9/19.3;border-radius:16%/7.5%;background:#0c0b1c;padding:3.2%;box-shadow:0 0 0 1.5px #2f2b5e inset,0 40px 70px -25px rgba(18,16,58,.55),0 12px 24px -12px rgba(18,16,58,.4)}
+.ph::after{content:"";position:absolute;top:2.6%;left:50%;transform:translateX(-50%);width:30%;height:3.3%;background:#0c0b1c;border-radius:99px;z-index:3}
+.scr{position:relative;height:100%;border-radius:13%/6%;overflow:hidden;background:radial-gradient(120% 60% at 50% 0,#2a2258,var(--app) 60%);color:#f2f0ff;direction:ltr;text-align:left;font-family:"Inter",sans-serif;container-type:inline-size}
+.in{position:absolute;inset:0;padding:17cqw 6cqw 6cqw;font-size:4.4cqw;line-height:1.35;display:flex;flex-direction:column;gap:3.5cqw;transition:opacity .45s,transform .5s}
+.lap{position:relative}
+.lid{background:#0c0b1c;border-radius:2.2%/3.4%;padding:1.8% 1.8% 2.6%;box-shadow:0 0 0 1.5px #2f2b5e inset,0 50px 90px -35px rgba(43,98,255,.45),0 20px 40px -20px rgba(18,16,58,.5)}
+.disp{position:relative;aspect-ratio:16/10;border-radius:.6%/1%;overflow:hidden;container-type:inline-size;direction:ltr;font-family:"Inter",sans-serif;color:#fff}
+.base{height:clamp(8px,1.6vw,16px);margin:0 -7%;background:linear-gradient(var(--base1),var(--base2));border-radius:0 0 50% 50%/0 0 100% 100%;position:relative}
+.base::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:14%;height:45%;background:#b3afcf;border-radius:0 0 8px 8px}
+
+/* app bits (inside screens, em-based) */
+.top{display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:1.15em}
+.top i{width:1.8em;height:1.8em;border-radius:.6em;background:var(--app2);display:grid;place-items:center;font-style:normal;color:var(--appm);font-size:.8em}
+.logo{display:flex;align-items:center;justify-content:center;gap:.5em;margin:10cqw 0 2cqw;font:800 2.1em/1 "Inter";letter-spacing:.04em}
+.logo img{width:1.25em;height:1.25em;object-fit:contain}
+.logo span{width:1px;height:1.2em;background:#fff;opacity:.6}
+.langs{display:flex;gap:1em;align-items:center;font-weight:600;font-size:.9em}
+.langs b{color:#9b7dff}
+.field{border:1px solid var(--appl);background:rgba(255,255,255,.03);border-radius:99px;padding:.8em 1.1em;color:var(--appm)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:3cqw;margin-top:auto}
+.tile2{border:1px solid var(--appl);border-radius:1em;padding:.8em;display:flex;align-items:center;gap:.6em;font-weight:600}
+.tile2 i{width:1.9em;height:1.9em;border-radius:.6em;background:linear-gradient(135deg,rgba(138,77,255,.35),rgba(43,98,255,.35));display:grid;place-items:center;font-style:normal}
+.song{display:flex;gap:.8em;align-items:center;padding:.55em;border-radius:1em;background:var(--app2)}
+.cov{width:2.9em;height:2.9em;border-radius:.7em;flex:none}
+.song b{display:block;font-size:.95em}.song small{color:var(--appm);font-size:.78em}
+.song .pl{margin-left:auto;width:1.9em;height:1.9em;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-size:.7em}
+.card{background:linear-gradient(180deg,#24204a,#1a1736);border:1px solid #37316e;border-radius:1.4em;padding:1.2em;display:flex;flex-direction:column;gap:.75em;text-align:center}
+.wd{font:600 2.6em/1 Georgia,serif}
+.left{font-size:.75em;color:var(--appm)}.left b{color:#ffc24b}
+.tr{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--appl);border-radius:99px;padding:.55em 1em}
+.tr small{font-size:.65em;letter-spacing:.1em;color:var(--appm)}
+.tr span{font:700 1.4em "Tajawal";direction:rtl}
+.lyr{color:var(--appm);font-size:.9em}.lyr b{color:#fff}
+.acts{display:flex;justify-content:center;gap:.6em}
+.acts i{width:2.3em;height:2.3em;border-radius:50%;border:1px solid var(--appl);display:grid;place-items:center}
+.acts i.on{background:var(--grad);border-color:transparent}
+.acts svg{width:1.1em;height:1.1em}
+.tag{color:#a98cff;font-weight:700;font-size:.75em;letter-spacing:.08em;text-align:left}
+.def{text-align:left;font-size:.88em}
+.chips{display:flex;flex-wrap:wrap;gap:.4em;justify-content:flex-start}
+.chips span{border:1px solid #4a3f99;border-radius:.7em;padding:.25em .7em;font-size:.85em}
+.voc{display:flex;flex-direction:column;gap:.55em}
+.vi{display:flex;align-items:center;gap:.7em;background:var(--app2);border-radius:.9em;padding:.6em .8em;transition:background .6s}
+.vi b{font-weight:600}
+.vi span{margin-left:auto;font:700 1.05em "Tajawal";color:#c4b3ff}
+.vi i{width:.5em;height:.5em;border-radius:50%;background:var(--grad);flex:none}
+.vi.new{background:linear-gradient(90deg,rgba(138,77,255,.55),rgba(43,98,255,.35))}
+.sub2{color:var(--appm);font-size:.8em}
+
+/* movie scene */
+.movie{position:absolute;inset:0;background:radial-gradient(45% 55% at 68% 38%,rgba(255,176,92,.55),transparent 62%),radial-gradient(40% 45% at 20% 30%,rgba(43,98,255,.5),transparent 70%),linear-gradient(180deg,#1a2152 0%,#3a2463 52%,#0b0a1c 100%)}
+.sky{position:absolute;inset:auto 0 0;height:56%;background:repeating-linear-gradient(90deg,#0c0b20 0 3.2%,#141236 3.2% 5%,#0c0b20 5% 7.4%,#1a1645 7.4% 10%);clip-path:polygon(0 40%,6% 40%,6% 20%,13% 20%,13% 48%,20% 48%,20% 8%,27% 8%,27% 35%,35% 35%,35% 18%,43% 18%,43% 44%,52% 44%,52% 0,58% 0,58% 30%,66% 30%,66% 14%,74% 14%,74% 40%,82% 40%,82% 22%,90% 22%,90% 46%,100% 46%,100% 100%,0 100%)}
+.win{position:absolute;inset:auto 0 0;height:56%;background-image:radial-gradient(#ffd98a 30%,transparent 35%);background-size:2.2cqw 3cqw;opacity:.18;clip-path:inherit}
+.hud{position:absolute;inset:auto 0 0;height:9cqw;background:linear-gradient(transparent,rgba(0,0,0,.65));display:flex;align-items:center;gap:1.5cqw;padding:0 2.5cqw;font-size:1.6cqw}
+.hud i{flex:1;height:.5cqw;border-radius:9px;background:rgba(255,255,255,.25);position:relative}
+.hud i::after{content:"";position:absolute;inset:0 58% 0 0;border-radius:9px;background:var(--grad)}
+.subs{position:absolute;inset:auto 0 9cqw;text-align:center;font:600 3cqw/1.4 "Inter";padding:0 3cqw}
+.w{background:none;border:0;color:#fff;padding:0;margin:0;cursor:pointer;text-shadow:0 2px 10px rgba(0,0,0,.9);font:inherit}
+.trB{background:none;border:0;padding:0;margin-left:.35em;color:#fff;cursor:pointer;vertical-align:-.12em;line-height:0}
+.trI{display:inline-block;width:1em;height:1em;filter:drop-shadow(0 2px 6px rgba(0,0,0,.8))}
+.subs.full .trB{color:#b39bff}
+.subs .ar{font:700 2.7cqw/1.4 "Tajawal",sans-serif;direction:rtl;color:#efeaff;text-shadow:0 2px 10px rgba(0,0,0,.9);max-height:0;opacity:0;overflow:hidden;transition:max-height .3s,opacity .3s,margin .3s}
+.subs.full .ar{max-height:6cqw;opacity:1;margin-top:.5cqw}
+.chip{position:absolute;top:2.5cqw;left:2.5cqw;background:rgba(10,9,28,.55);border:1px solid rgba(255,255,255,.15);border-radius:99px;padding:.6cqw 1.6cqw;font-size:1.6cqw;display:flex;gap:1cqw;align-items:center}
+.chip::before{content:"";width:1cqw;height:1cqw;border-radius:50%;background:#7bffb8;box-shadow:0 0 1cqw #7bffb8;animation:pulse 1.6s infinite}
+.bub{position:absolute;left:0;top:0;transform:translate(-50%,-100%) scale(.9);transform-origin:50% 100%;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;display:flex;flex-direction:column;align-items:center;z-index:2}
+.bub.show{opacity:1;transform:translate(-50%,-100%)}
+.bub span{background:rgba(16,28,30,.88);border:1.5px solid #8a5cff;box-shadow:0 0 0 1px rgba(43,98,255,.35),0 .6cqw 2cqw rgba(0,0,0,.45);border-radius:.7em;padding:.35em .9em;font:700 2.1cqw/1.3 "Tajawal",sans-serif;color:#fff;direction:rtl;white-space:nowrap;box-shadow:0 .6cqw 2cqw rgba(0,0,0,.45)}
+.bub svg{width:1.1cqw;height:2.2cqw;margin-top:-1px}
+.bub.show{pointer-events:auto;cursor:pointer}
+.wcard{position:absolute;inset:0;display:grid;place-items:center;background:rgba(6,5,22,.5);opacity:0;pointer-events:none;transition:opacity .2s;z-index:5;font-size:14px}
+.wcard.show{opacity:1;pointer-events:auto}
+.wc-in{--b:#e4e3ec;--m:#7c7b8a;--f:#f8f8fc;--k:1;width:30em;flex:none;border-radius:1.8em;padding:1.8em 1.8em 1.5em;background:#fff;color:#1b1a2e;text-align:center;position:absolute;left:50%;top:50%;transform-origin:50% 50%;box-shadow:0 1.5em 4em rgba(0,0,0,.45);transform:translate(-50%,-50%) scale(calc(var(--k)*.95));transition:transform .2s;font-family:"Inter",sans-serif}
+.wcard.show .wc-in{transform:translate(-50%,-50%) scale(var(--k))}
+html[data-mode=dark] .wc-in{--b:#3a3949;--m:#9d9bae;--f:#252431;background:linear-gradient(160deg,#2c2a3b,#1f1e29);color:#f2f0ff}
+.wc-x{position:absolute;top:1.1em;right:1.1em;width:2.4em;height:2.4em;border-radius:.8em;border:1px solid var(--b);background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer;padding:0}
+.wc-x svg,.wc-b svg{width:1.1em;height:1.1em}
+.wc-w{font:500 3.6em/1.1 Georgia,"Times New Roman",serif;margin:.35em 0 .2em}
+.wc-l{font-size:.9em;color:var(--m)}.wc-l b{color:#f5b52e;font-weight:400}
+.wc-a{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--b);background:var(--f);border-radius:99px;padding:.7em 1.3em;margin:1em 0}
+.wc-a small{font-size:.72em;letter-spacing:.12em;color:var(--m)}
+.wc-a span{font:700 1.6em "Tajawal",sans-serif;direction:rtl}
+.wc-s{color:var(--m);font-size:1em;margin-bottom:1em}.wc-s b{color:inherit;font-weight:600}
+html[data-mode=dark] .wc-s b{color:#fff}html:not([data-mode=dark]) .wc-s b{color:#1b1a2e}
+.wc-t{font:600 1.15em/1.4 "Tajawal",sans-serif;direction:rtl;color:var(--m);max-height:0;opacity:0;overflow:hidden;margin-top:-.6em;transition:max-height .25s,opacity .25s,margin .25s}
+.wc-t.show{max-height:3em;opacity:1;margin:-.4em 0 1em}
+.wc-btns{display:flex;justify-content:center;gap:.7em}
+.wc-b{width:2.9em;height:2.9em;border-radius:50%;border:1px solid var(--b);background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer;padding:0}
+.wc-b.on{background:rgba(116,66,255,.15);border-color:#7442ff;color:#7442ff}
+html[data-mode=dark] .wc-b.on{color:#b39bff;border-color:#8a5cff}
+.wc-ok{height:1.6em;font-size:.8em;color:#7442ff;margin-top:.4em;opacity:0;transition:opacity .2s}
+html[data-mode=dark] .wc-ok{color:#b39bff}
+.wc-ok.show{opacity:1}
+.wc-d{display:flex;align-items:center;gap:.6em;border:1px solid var(--b);border-radius:1.2em;padding:.8em 1.1em;margin-top:.5em;text-align:left;font-weight:500}
+.wc-d span{flex:1}
+.wc-d em{font-style:normal;font-size:.75em;letter-spacing:.1em;color:#7442ff;border:1px solid #9b80ff;background:rgba(116,66,255,.1);border-radius:99px;padding:.3em .8em}
+html[data-mode=dark] .wc-d em{color:#b39bff}
+.wc-d i{font-style:normal;color:var(--m)}
+.pop{position:absolute;left:50%;bottom:17cqw;width:34cqw;transform:translate(-50%,1.5cqw) scale(.95);opacity:0;pointer-events:none;transition:.28s;font-size:1.75cqw}
+.pop.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.pop .card{gap:.6em;box-shadow:0 2cqw 5cqw rgba(0,0,0,.5)}
+.pop .wd{font-size:2.3em}
+.pop button.sv{border:0;border-radius:.8em;background:var(--grad);color:#fff;font-weight:700;padding:.75em;cursor:pointer;font-size:1em}
+.pop button.sv.done{background:#2c2858}
+@keyframes pulse{50%{opacity:.3}}
+
+/* ---------- hero ---------- */
+.hero{padding:80px 0 30px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -10% 0;height:70%;background:radial-gradient(50% 60% at 50% 100%,rgba(116,66,255,.16),transparent 70%)}
+.hero .wrap{position:relative}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mute);margin-bottom:22px}
+.pill b{color:var(--pur)}
+.hero h1{font-size:clamp(40px,7vw,80px);font-weight:700;line-height:1.28;margin-bottom:22px}
+html[lang=en] .hero h1{line-height:1.1;letter-spacing:-.5px}
+.hero h1 span,.grad-t{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{margin:0 auto 34px}
+.stage{position:relative;z-index:0;margin:56px auto 0;max-width:980px;padding-bottom:4%;isolation:isolate}
+.hero .btns{position:relative;z-index:2}
+.stage .lap{width:100%;margin:0 auto}
+.stage .ph{position:absolute;width:23%;bottom:0;inset-inline-end:0}
+html[dir=rtl] .stage .ph{inset-inline-end:auto;inset-inline-start:0}
+.try{margin-top:22px;color:var(--mute);font-size:15px}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);background:var(--soft);margin-top:60px}
+.row3 div{padding:30px 20px;text-align:center}
+.row3 b{display:block;font-size:clamp(22px,3vw,32px);line-height:1.3}
+.row3 span{color:var(--mute);font-size:15px}
+@media(max-width:600px){.row3{grid-template-columns:minmax(0,1fr)}.row3 div{padding:18px}}
+
+/* ---------- story ---------- */
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}
+.sticky{position:sticky;top:100px;height:min(640px,calc(100vh - 130px));display:grid;place-items:center}
+.sticky .ph{height:100%;width:auto}
+.glow{position:absolute;inset:0;background:radial-gradient(closest-side,rgba(116,66,255,.22),transparent)}
+.sticky .in{opacity:0}
+.sticky .in.on{opacity:1}
+.chapters{padding:12vh 0}
+.ch{min-height:70vh;display:flex;flex-direction:column;justify-content:center}
+.ch:not(.on) h3,.ch:not(.on) p,.ch:not(.on) em{color:var(--line)}
+.ch em{font-style:normal;font-weight:800;color:var(--pur);margin-bottom:10px;font-family:"Inter"}
+.ch h3{font-size:clamp(26px,3.6vw,40px);font-weight:700;margin-bottom:14px}
+.ch p{color:var(--mute);font-size:18px;margin:0;max-width:44ch}
+.ch .ph{display:none}
+.in:has(.shot){padding:0}
+.disp.wide{aspect-ratio:16/9}
+.shot.d{display:none!important}
+html[data-mode=dark] .shot.l{display:none!important}
+html[data-mode=dark] .shot.d{display:block!important}
+html:not([data-mode=dark]) .ph:not(.real) .scr{background:linear-gradient(#fdfcff,#f1effa);color:#12103a;--app2:#ecebf7;--appl:#dcd9f0;--appm:#7a7799}
+html:not([data-mode=dark]) .ph:not(.real) .vi span{color:#6a3cf0}
+html:not([data-mode=dark]) .ph:not(.real) .vi.new{color:#fff}
+html:not([data-mode=dark]) .ph:not(.real) .vi.new span{color:#fff}
+html:not([data-mode=dark]) .ph:not(.real) .logo span{background:#12103a}
+html[data-mode=dark] .ph{box-shadow:0 0 0 1.5px #3a3a42 inset,0 40px 70px -25px rgba(0,0,0,.7)}
+.ph.real{aspect-ratio:720/1478;padding:1.6%;border-radius:11%/5.4%}
+.ph.real::after{width:3.6%;height:auto;aspect-ratio:1;top:1.9%}
+.ph.real .scr{border-radius:9.6%/4.7%;background:#1c1b22}
+.shot{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+@media(max-width:860px){
+ .story .wrap{grid-template-columns:minmax(0,1fr)}
+ .sticky{display:none}
+ .chapters{padding:0}
+ .ch{min-height:0;margin-bottom:72px}
+ .ch:not(.on) h3,.ch:not(.on) p{color:inherit}
+ .ch:not(.on) p{color:var(--mute)}
+ .ch:not(.on) em{color:var(--pur)}
+ .ch .ph{display:block;width:min(270px,72%);margin:28px auto 0}
+}
+
+/* ---------- bento ---------- */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:52px}
+.tile{background:var(--soft);border:1px solid var(--line);border-radius:28px;padding:30px;overflow:hidden;position:relative}
+.tile h3{font-size:22px;margin-bottom:8px}
+.tile p{color:var(--mute);margin:0;font-size:16px}
+.t1{grid-column:span 4;background:var(--grad);color:#fff;border:0}
+.t1 p{color:rgba(255,255,255,.85)}
+.lines{margin-top:26px;display:flex;flex-direction:column;gap:12px;direction:ltr;text-align:left}
+.lines div{background:rgba(10,9,40,.35);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:12px 16px;font:500 clamp(14px,1.7vw,18px) "Inter";display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.lines small{font-size:12px;opacity:.7;border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:1px 8px}
+.lines mark{background:#fff;color:var(--pur);border-radius:6px;padding:0 6px;font-weight:700}
+.lines em{font:700 15px "Tajawal";font-style:normal;margin-left:auto;background:rgba(255,255,255,.18);border-radius:8px;padding:2px 10px}
+.t2{grid-column:span 2;display:flex;flex-direction:column}
+.t2 .mini{margin-top:22px;font-size:15px;direction:ltr;font-family:Inter}
+.t2 .mini .card{background:var(--card);border-color:var(--line);color:var(--ink);box-shadow:0 20px 40px -24px rgba(18,16,58,.4)}
+.t2 .mini .tr{border-color:var(--line)}.t2 .mini .tr span{color:var(--pur)}
+.t2 .mini .chips span{border-color:#cfc6ff;color:var(--pur)}
+.t2 .mini .tag{color:var(--pur)}
+.t3,.t4,.t5{grid-column:span 2}
+.ico{width:46px;height:46px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;margin-bottom:18px;color:var(--pur)}
+.ico svg{width:24px;height:24px}
+@media(max-width:900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.t3,.t4,.t5{grid-column:span 1}.t5{grid-column:span 2}}
+@media(max-width:560px){.bento{grid-template-columns:minmax(0,1fr)}.t1,.t2,.t3,.t4,.t5{grid-column:span 1}}
+
+/* ---------- sync ---------- */
+.sync{background:var(--soft)}
+.pair{position:relative;max-width:940px;margin:56px auto 0;padding-bottom:3%}
+.pair .lap{width:84%}
+.pair .lap{margin-left:auto;margin-right:0}
+.pair .ph{position:absolute;width:21%;bottom:0;left:0;right:auto}
+.dash{position:absolute;inset:0;background:linear-gradient(180deg,#1c1940,#121027);display:grid;grid-template-columns:18% 1fr}
+.side{border-right:1px solid #2c2858;padding:3cqw 2cqw;display:flex;flex-direction:column;gap:1.6cqw;font-size:1.5cqw;color:var(--appm)}
+.side .logo{margin:0 0 2cqw;font-size:2.2cqw;justify-content:flex-start;color:#fff}
+.side div{padding:.8cqw 1.2cqw;border-radius:1cqw}
+.side div.on{background:#2c2858;color:#fff}
+.main{padding:3cqw;display:flex;flex-direction:column;gap:1.6cqw;font-size:1.6cqw}
+.main h4{margin:0;font-size:2.6cqw}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4cqw}
+.wc{background:#221e48;border:1px solid #332e66;border-radius:1.4cqw;padding:1.6cqw;transition:background .6s}
+.wc b{display:block;font:600 2.3cqw Georgia,serif}
+.wc span{font:700 1.8cqw "Tajawal";color:#c4b3ff}
+.wc small{display:block;color:var(--appm);font-size:1.2cqw;margin-top:.6cqw}
+.wc.new{background:linear-gradient(135deg,rgba(138,77,255,.6),rgba(43,98,255,.45))}
+.arrow{display:flex;justify-content:center;gap:10px;align-items:center;margin-top:26px;color:var(--mute);font-size:15px}
+.arrow i{width:10px;height:10px;border-radius:50%;background:var(--grad);animation:hop 1.4s infinite}
+.arrow i:nth-child(2){animation-delay:.2s}.arrow i:nth-child(3){animation-delay:.4s}
+@keyframes hop{50%{transform:translateY(-6px);opacity:.5}}
+
+/* ---------- download ---------- */
+.band{background:var(--grad);color:#fff;border-radius:36px;padding:70px 24px;text-align:center;position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;inset:-40% -10% auto auto;width:60%;height:140%;background:radial-gradient(circle,rgba(255,255,255,.25),transparent 60%)}
+.band>*{position:relative;z-index:1}
+.band img{width:84px;height:84px;object-fit:contain;margin:0 auto 18px;background:#fff;border-radius:22px;padding:17px}
+.band .lead{color:rgba(255,255,255,.85);margin:12px auto 0}
+.band .btns{justify-content:center;margin-top:30px}
+.band .btn.play{background:#fff;color:#12103a}
+.band .btn.pc{background:rgba(18,16,58,.9);box-shadow:none}
+
+.faq{max-width:820px;margin:0 auto}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}
+summary::after{content:"+";font:400 26px "Inter";color:var(--pur)}
+details[open] summary::after{content:"−"}
+details p{color:var(--mute);margin:8px 0 0}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+footer ul{display:flex;flex-wrap:wrap;gap:18px;list-style:none;margin:0;padding:0;margin-inline-start:auto}
+footer a:hover{color:var(--ink)}
+.proto{background:#ffd166;color:#2a1d00;text-align:center;font-size:13px;padding:6px 12px;font-weight:600}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.ch{opacity:1}}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="FLIX"><img class="lgF" src="assets/logoF.png" alt=""><span class="lgT"></span></a>
+  <ul>
+   <li><a href="#how" data-en="How it works">إزاي بيشتغل</a></li>
+   <li><a href="#features" data-en="Features">المميزات</a></li>
+   <li><a href="#faq" data-en="FAQ">أسئلة</a></li>
+  </ul>
+  <a class="navcta" href="#download" data-en="Download">حمّل التطبيق</a>
+  <button class="mode" id="mode" type="button" aria-label="Dark mode"></button>
+  <button class="lang" id="lang" type="button">English</button>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <div class="wrap">
+  <div class="pill"><b>●</b> <span data-en="Learn from what you love">اتعلم من اللي بتحبه</span></div>
+  <h1  data-en="Learn languages<br><span>from what you watch.</span>">اتعلم اللغات<br><span>من اللي بتتفرج عليه.</span></h1>
+  <p class="lead" data-en="Tap any word in the subtitles and FLIX translates it instantly, then saves it to your vocabulary on your phone and PC.">دوس على أي كلمة في الترجمة، وFLIX يترجمهالك في لحظتها ويحفظها في قاموسك على الموبايل والكمبيوتر.</p>
+  <div class="btns" id="btns1"></div>
+
+  <div class="stage">
+   <div class="lap">
+    <div class="lid"><div class="disp" id="demo">
+     <div class="movie"><div class="sky"></div><div class="win"></div></div>
+     <span class="chip">Tap any word</span>
+     <div class="bub" id="bub"><span id="pa"></span><svg viewBox="0 0 12 22" fill="none" stroke="url(#bg)" stroke-width="1.6" stroke-linecap="round"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a4dff"/><stop offset="1" stop-color="#2b62ff"/></linearGradient></defs><path d="M6 0c-3 4 3 6 0 10s3 6 0 11"/></svg></div>
+     <div class="wcard" id="wcard"><div class="wc-in" role="dialog" aria-label="Word card">
+      <button class="wc-x" id="wcX" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="wc-w" id="wcW"></div>
+      <div class="wc-l"><b>⚡</b> <span id="wcN"></span> of 30 dictionary lookups left today</div>
+      <div class="wc-a"><small>ARABIC</small><span id="wcA"></span></div>
+      <div class="wc-s" id="wcS"></div>
+      <div class="wc-t" id="wcT">عمري ما كنت متخيل إني هلاقيك هنا</div>
+      <div class="wc-btns">
+       <button class="wc-b" id="wcSpk" type="button" aria-label="Listen"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+       <button class="wc-b" id="wcSave" type="button" aria-label="Save"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+       <button class="wc-b" id="wcTr" type="button" aria-label="Translate the line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h10M8 3v2M5 5c1 4 4 7 7 8M11 5c-1 4-4 7-7 8M13 21l4-10 4 10M14.5 17.5h5"/></svg></button>
+       <button class="wc-b" id="wcCp" type="button" aria-label="Copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2"/></svg></button>
+      </div>
+      <div class="wc-ok" id="wcOk"></div>
+      <div class="wc-d"><span>Dictionary meaning</span><em>PREMIUM</em><i>›</i></div>
+     </div></div>
+     <div class="subs" id="subs"></div>
+     <div class="hud"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg><i></i><span>1:12:40</span></div>
+    </div></div>
+    <div class="base"></div>
+   </div>
+  </div>
+  <p class="try" data-en="Try it: tap any word in the movie, then tap its meaning to open the word card.">جرّب: دوس على أي كلمة في الفيلم، وبعدين دوس على الترجمة علشان يفتح كارت الكلمة.</p>
+ </div>
+</header>
+
+<div class="row3">
+ <div><b class="grad-t" data-en="1 tap">ضغطة واحدة</b><span data-en="to translate any word">وتترجم أي كلمة</span></div>
+ <div><b class="grad-t" data-en="2 devices">جهازين</b><span data-en="phone and PC, one account">موبايل وكمبيوتر بحساب واحد</span></div>
+ <div><b class="grad-t" data-en="0 pauses">من غير توقيف</b><span data-en="keep watching while you learn">تتعلم وإنت بتكمّل الفرجة</span></div>
+</div>
+
+<section class="story" id="how">
+ <div class="wrap">
+  <div class="sticky"><div class="glow"></div><div class="ph real"><div class="scr" id="storyScr"></div></div></div>
+  <div class="chapters" id="chapters"></div>
+ </div>
+</section>
+
+<section id="features" style="padding-top:40px">
+ <div class="wrap center">
+  <h2 data-en="Everything you need. Nothing extra.">كل اللي محتاجه، ومفيش حاجة زيادة.</h2>
+  <p class="lead" data-en="FLIX turns the time you already spend watching into real progress.">FLIX بيحوّل الوقت اللي بتقضيه في الفرجة لتقدم حقيقي في اللغة.</p>
+ </div>
+ <div class="wrap">
+  <div class="bento">
+   <div class="tile t3"><h3>My Vocabulary</h3><p data-en="All your saved words in one place, ready to review.">كل كلماتك المحفوظة في مكان واحد، جاهزة للمراجعة.</p></div>
+   <div class="tile t4"><h3 data-en="Songs too">والأغاني كمان</h3><p data-en="Learn from the lyrics you listen to every day.">اتعلم من كلام الأغاني اللي بتسمعها كل يوم.</p></div>
+   <div class="tile t5"><h3 data-en="Free plan">باقة مجانية</h3><p data-en="Start for free. Upgrade for more daily words and AI features.">ابدأ ببلاش، وارفع الباقة علشان كلمات أكتر ومميزات ذكاء اصطناعي.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sync">
+ <div class="wrap center">
+  <h2 data-en="Save on your PC. Review on your phone.">احفظ على الكمبيوتر، وراجع على الموبايل.</h2>
+  <p class="lead" data-en="Your words follow you. Same account, same vocabulary, wherever you are.">كلماتك بتمشي معاك. نفس الحساب ونفس القاموس، في أي مكان.</p>
+  <div class="pair">
+   <div class="lap"><div class="lid"><div class="disp wide"><img class="shot l" src="assets/lpcvoc.webp" alt="FLIX My Vocabulary on PC"><img class="shot d" src="assets/pcvoc.webp" alt="FLIX My Vocabulary on PC"></div></div><div class="base"></div></div>
+   <div class="ph real"><div class="scr"><img class="shot l" src="assets/lsync.webp" alt="FLIX My Vocabulary on phone"><img class="shot d" src="assets/syncph.webp" alt="FLIX My Vocabulary on phone"></div></div>
+  </div>
+  <div class="arrow"><i></i><i></i><i></i><span data-en="Syncs automatically">بتتزامن لوحدها</span></div>
+ </div>
+</section>
+
+<section id="download">
+ <div class="wrap">
+  <div class="band">
+   <img src="assets/logo.png" alt="">
+   <h2 data-en="Learn from what you love.">اتعلم من اللي بتحبه.</h2>
+   <p class="lead" data-en="Get FLIX on your phone and your PC.">نزّل FLIX على موبايلك وعلى الكمبيوتر.</p>
+   <div class="btns" id="btns2"></div>
+  </div>
+ </div>
+</section>
+
+<section id="faq" style="padding-top:40px">
+ <div class="faq"><div class="wrap">
+  <h2 class="center" data-en="Questions">أسئلة بتتكرر</h2>
+  <div style="margin-top:28px">
+   <details><summary data-en="Is FLIX free?">هل FLIX مجاني؟</summary><p data-en="Yes, there is a free plan with ads. Paid plans remove the limits and add AI features.">أيوه، فيه باقة مجانية فيها إعلانات. والباقات المدفوعة بتشيل الحدود وبتضيف مميزات الذكاء الاصطناعي.</p></details>
+   <details><summary data-en="Which devices does it work on?">بيشتغل على أنهي أجهزة؟</summary><p data-en="Android phones from Google Play, and Windows PCs from this site.">موبايلات Android من Google Play، والكمبيوتر من الموقع ده.</p></details>
+   <details><summary data-en="Do my words move between phone and PC?">كلماتي بتتنقل بين الموبايل والكمبيوتر؟</summary><p data-en="Yes. Sign in with the same account and your vocabulary syncs on both.">أيوه. ادخل بنفس الحساب وقاموسك هيبقى واحد على الاتنين.</p></details>
+  </div>
+ </div></div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="FLIX"><img class="lgF" src="assets/logoF.png" alt=""><span class="lgT"></span></a>
+  <ul>
+   <li><a href="privacy.html" data-en="Privacy">الخصوصية</a></li>
+   <li><a href="terms.html" data-en="Terms">الشروط</a></li>
+   <li><a href="delete-account.html" data-en="Delete account">حذف الحساب</a></li>
+   <li><span dir="ltr">support@flixlearn.me</span></li>
+  </ul>
+ </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* buttons */
+const playSvg='<svg viewBox="0 0 24 24"><path fill="#00d07a" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#ffc400" d="m16.7 15.3-3.3-3.3 3.3-3.3 3.8 2.2c1 .6 1 1.6 0 2.2z"/><path fill="#ff3d57" d="M16.7 15.3 13.4 12l-9.8 9.8c.4.2.9.2 1.4-.1z"/><path fill="#2f8bff" d="M16.7 8.7 5 2.3c-.5-.3-1-.3-1.4-.1L13.4 12z"/></svg>';
+const winSvg='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10 4.5v7H3zm8-1.2L21 3v8.5H11zM3 12.5h7v7l-7-1zm8 0h10V21l-10-1.4z"/></svg>';
+const btns=`<a class="btn play" href="#download">${playSvg}<span><small data-en="Coming soon on">قريبًا على</small><b>Google Play</b></span></a><a class="btn pc" href="#download">${winSvg}<span><small data-en="Download for">حمّل نسخة</small><b data-en="Windows PC">الكمبيوتر</b></span></a>`;
+$('btns1').innerHTML=btns;$('btns2').innerHTML=btns;
+
+/* icons */
+const ic={
+ spk:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4l5-4v14l-5-4H4zM16 8.5a5 5 0 0 1 0 7" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M4 9h4l5-4v14l-5-4H4z"/></svg>',
+ bm:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+ tr:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 5h10M8 3v2M5 5c1 4 4 7 7 8M11 5c-1 4-4 7-7 8M13 21l4-10 4 10M14.5 17.5h5"/></svg>',
+ cp:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2"/></svg>'
+};
+
+/* app screens */
+const scr={
+ home:()=>`<div class="logo"><img src="assets/logo.png" alt="">FLIX</div>
+  <div class="langs" style="justify-content:center">EN <b>⇄</b> AR</div>
+  <div class="field">Translate anything</div>
+  <div class="sub2" style="margin-top:2cqw">Continue</div>
+  <div class="song"><div class="cov" style="background:linear-gradient(135deg,#ff8a5b,#7442ff)"></div><div><b>City Lights</b><small>Movie · 1h 12m left</small></div><div class="pl">▶</div></div>
+  <div class="row2"><div class="tile2"><i>♪</i>Songs</div><div class="tile2"><i>▶</i>Movies</div></div>`,
+ songs:()=>`<div class="top">Songs <i>⌕</i></div>
+  ${[['Midnight Drive','Sample artist','#ff6fa8,#7442ff'],['Paper Hearts','Sample artist','#4fd1c5,#2b62ff'],['Golden Hour','Sample artist','#ffc24b,#ff6f61'],['Ocean Eyes Away','Sample artist','#8a4dff,#1d1a3a'],['Northern Sky','Sample artist','#6ee7ff,#7442ff']].map(s=>`<div class="song"><div class="cov" style="background:linear-gradient(135deg,${s[2]})"></div><div><b>${s[0]}</b><small>${s[1]}</small></div><div class="pl">▶</div></div>`).join('')}`,
+ card:()=>`<div class="card" style="margin-top:2cqw">
+  <div class="wd">lonely</div>
+  <div class="left"><b>⚡</b> 27 of 30 lookups left today</div>
+  <div class="tr"><small>ARABIC</small><span>وحيد</span></div>
+  <div class="lyr">I'm so <b>lonely</b>, listen to my heart</div>
+  <div class="acts"><i>${ic.spk}</i><i class="on">${ic.bm}</i><i>${ic.tr}</i><i>${ic.cp}</i></div>
+  <div class="tag">✦ ADJECTIVE</div>
+  <div class="def">Feeling sad because one is alone.</div>
+  <div class="chips"><span>alone</span><span>isolated</span><span>forlorn</span></div></div>`,
+ vocab:list=>`<div class="top">My Vocabulary <i>${list.length}</i></div>
+  <div class="field" style="padding:.55em 1em">Search your words</div>
+  <div class="voc">${list.map((w,i)=>`<div class="vi${w[2]?' new':''}"><i></i><b>${esc(w[0])}</b><span>${esc(w[1])}</span></div>`).join('')}</div>`
+};
+
+/* vocabulary state shared by hero phone and sync section */
+let voc=[['lonely','وحيد'],['journey','رحلة'],['whisper','همسة'],['brave','شجاع'],['tough','صعب'],['heart','قلب']];
+const renderVoc=()=>{
+ const v=voc.slice(0,6);
+};
+renderVoc();
+
+/* hero demo */
+const dict={I:'أنا',never:'أبدًا',thought:'افتكرت',would:'سوف',find:'ألاقي',you:'إنت',here:'هنا'};
+const line='I never thought I would find you here';
+const subs=$('subs'),bub=$('bub'),demo=$('demo');
+subs.innerHTML='<div class="en">'+line.split(' ').map(w=>`<button class="w" type="button">${w}</button>`).join(' ')+'<button class="trB" type="button" aria-label="Translate the line"><svg class="trI" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h10M8 3v2M5 5c1 4 4 7 7 8M11 5c-1 4-4 7-7 8M13 21l4-10 4 10M14.5 17.5h5"/></svg></button></div><div class="ar">عمري ما كنت متخيل إني هلاقيك هنا</div>';
+let curB=null;
+const place=()=>{if(!curB)return;const d=demo.getBoundingClientRect(),r=curB.getBoundingClientRect();bub.style.left=(r.left+r.width/2-d.left)+'px';bub.style.top=(r.top-d.top-2)+'px'};
+subs.addEventListener('click',e=>{if(e.target.closest('.trB')){subs.classList.toggle('full');const t0=performance.now();const tick=()=>{place();if(performance.now()-t0<360)requestAnimationFrame(tick)};tick();return}const b=e.target.closest('.w');if(!b)return;subs.querySelectorAll('.w').forEach(x=>x.classList.toggle('on',x===b));curB=b;$('pa').textContent=dict[b.textContent]||'';place();bub.classList.add('show')});
+demo.addEventListener('click',e=>{if(e.target.closest('.w,.trB,.bub,.wcard'))return;bub.classList.remove('show');curB=null;subs.querySelectorAll('.w').forEach(x=>x.classList.remove('on'))});
+const ro=new ResizeObserver(place);ro.observe(demo);
+
+/* word card */
+const wcard=$('wcard'),wcSave=$('wcSave'),wcOk=$('wcOk');let left=28,saved=new Set(),okT;
+const wcIn=wcard.querySelector('.wc-in');
+const fit=()=>{const k=Math.min(1,demo.clientWidth*.52/wcIn.offsetWidth,demo.clientHeight*.92/wcIn.offsetHeight);wcIn.style.setProperty('--k',k.toFixed(3))};
+new ResizeObserver(fit).observe(demo);
+const flash=t=>{wcOk.textContent=t;wcOk.classList.add('show');clearTimeout(okT);okT=setTimeout(()=>wcOk.classList.remove('show'),1600)};
+const openCard=()=>{if(!curB)return;const w=curB.textContent;$('wcW').textContent=w;$('wcN').textContent=left;left=Math.max(0,left-1);$('wcA').textContent=dict[w]||'';
+ $('wcS').innerHTML=line.split(' ').map(x=>x===w?'<b>'+esc(x)+'</b>':esc(x)).join(' ');
+ wcSave.classList.toggle('on',saved.has(w));$('wcTr').classList.remove('on');$('wcT').classList.remove('show');wcOk.classList.remove('show');fit();wcard.classList.add('show')};
+bub.addEventListener('click',e=>{e.stopPropagation();openCard()});
+$('wcX').addEventListener('click',e=>{e.stopPropagation();wcard.classList.remove('show')});
+wcard.addEventListener('click',e=>{e.stopPropagation();if(e.target===wcard)wcard.classList.remove('show')});
+wcSave.addEventListener('click',()=>{const w=$('wcW').textContent;if(saved.has(w)){saved.delete(w);wcSave.classList.remove('on')}else{saved.add(w);wcSave.classList.add('on');flash('✓ Saved')}});
+$('wcSpk').addEventListener('click',()=>{try{const u=new SpeechSynthesisUtterance($('wcW').textContent);u.lang='en-US';speechSynthesis.cancel();speechSynthesis.speak(u)}catch(_){}});
+$('wcTr').addEventListener('click',()=>{const on=$('wcT').classList.toggle('show');$('wcTr').classList.toggle('on',on);setTimeout(fit,260)});
+$('wcCp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('wcW').textContent);flash('✓ Copied')}catch(_){flash('Copy not allowed here')}});
+/* show the card once on load so the idea is visible */
+setTimeout(()=>{const b=subs.querySelectorAll('.w')[5];if(b&&!curB)b.click()},1200);
+
+/* story */
+const chs=[
+ ['s1','01','افتح FLIX','Open FLIX','ترجم أي حاجة، أو كمّل الأغنية أو الفيلم اللي كنت فيه.','Translate anything, or continue the song or movie you were on.'],
+ ['s2','02','شغّل اللي بتحبه','Play what you love','الكلام بيظهر تحت الأغنية أو الفيلم وإنت بتسمع.','The lyrics and subtitles show up as you listen.'],
+ ['s3','03','دوس على الكلمة','Tap the word','الترجمة ونطق الكلمة والجملة اللي جت فيها، في كارت واحد.','The translation, the pronunciation and the line it came from, in one card.'],
+ ['s4','04','راجع كلماتك','Review your words','كل كلمة حفظتها في My Vocabulary بالتعريف والمرادفات وأمثلة.','Every word you saved, in My Vocabulary, with definitions, synonyms and examples.']
+];
+const body=k=>`<img class="shot l" src="assets/l${k.slice(1)}.webp" alt=""><img class="shot d" src="assets/${k}.webp" alt="" loading="lazy">`;
+$('storyScr').innerHTML=chs.map((c,i)=>`<div class="in${i?'':' on'}">${body(c[0])}</div>`).join('');
+$('chapters').innerHTML=chs.map((c,i)=>`<div class="ch${i?'':' on'}" data-i="${i}"><em>${c[1]}</em><h3 data-en="${c[3]}">${c[2]}</h3><p data-en="${c[5]}">${c[4]}</p><div class="ph real"><div class="scr"><div class="in">${body(c[0])}</div></div></div></div>`).join('');
+const ins=[...$('storyScr').children],cs=[...$('chapters').children];
+const so=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const i=+x.target.dataset.i;cs.forEach((c,j)=>c.classList.toggle('on',j===i));ins.forEach((p,j)=>p.classList.toggle('on',j===i))}),{rootMargin:'-45% 0px -45% 0px'});
+cs.forEach(c=>so.observe(c));
+
+/* language */
+const els=[...document.querySelectorAll('[data-en]')];els.forEach(e=>e.dataset.ar=e.innerHTML);
+const lb=$('lang');
+const setLang=l=>{const en=l==='en';document.documentElement.lang=l;document.documentElement.dir=en?'ltr':'rtl';els.forEach(e=>e.innerHTML=en?e.dataset.en:e.dataset.ar);lb.textContent=en?'العربية':'English';try{localStorage.setItem('flix-lang',l)}catch(_){}};
+lb.addEventListener('click',()=>setLang(document.documentElement.lang==='en'?'ar':'en'));
+let stored='ar';try{stored=localStorage.getItem('flix-lang')||'ar'}catch(_){}
+if(stored==='en')setLang('en');
+
+const mb=$('mode');
+const sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+const moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/></svg>';
+const setMode=m=>{const d=m==='dark';if(d)document.documentElement.dataset.mode='dark';else delete document.documentElement.dataset.mode;mb.innerHTML=d?sun:moon;mb.setAttribute('aria-label',d?'Light mode':'Dark mode');try{localStorage.setItem('flix-mode',m)}catch(_){}};
+mb.addEventListener('click',()=>setMode(document.documentElement.dataset.mode==='dark'?'light':'dark'));
+let sm='light';try{sm=localStorage.getItem('flix-mode')||'light'}catch(_){}
+setMode(sm);
+
+}
+</script>
+</body>
+</html>
